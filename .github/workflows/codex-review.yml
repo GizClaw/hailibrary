@@ -44,7 +44,7 @@ jobs:
           || startsWith(github.event.comment.body, '@codex review ')
         )
       )
-    uses: GizClaw/github-workflows/.github/workflows/codex-openai-review.yml@cff6ec446b57dff4cd682dd8539bc6de79f516c4
+    uses: GizClaw/github-workflows/.github/workflows/codex-openai-review.yml@112373e7568c7ac83b5fd2af6fb2f2e4cfccc30b
     with:
       model: gpt-5.6-terra
       effort: medium
@@ -83,5 +83,3 @@ jobs:
         literary, factual, safety, schema, adaptation, localization, artwork-contract,
         question-evidence, vocabulary, Writer, Style, correctness, or security findings.
       pull_request_number: ${{ inputs.pull_request_number }}
-    secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
